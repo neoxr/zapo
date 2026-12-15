@@ -1,6 +1,6 @@
 {
    "name": "@neoxr/zapo",
-   "version": "1.2.23",
+   "version": "1.2.21",
    "description": "TypeScript connector for building WhatsApp Bot (ZapoJS)",
    "main": "lib/index.js",
    "files": [
@@ -28,6 +28,7 @@
    "homepage": "https://github.com/neoxr/zapo#readme",
    "dependencies": {
       "@cacheable/node-cache": "~1.4.0",
+      "@neoxr/ab-test": "npm:@neoxr/zapo",
       "@neoxr/api": "^1.5.3",
       "@neoxr/helper": "latest",
       "@zapo-js/media-utils": "^1.0.0",
